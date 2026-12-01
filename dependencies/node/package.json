@@ -1,0 +1,18 @@
+{
+  "name": "pi-security-node-dependency-fixtures",
+  "version": "0.0.1",
+  "private": true,
+  "description": "QA-only manifest; do not install",
+  "dependencies": {
+    "lodash": "4.17.11",
+    "minimist": "1.2.0",
+    "axios": "0.18.0",
+    "express": "4.16.0",
+    "jsonwebtoken": "8.1.0",
+    "serialize-javascript": "1.5.0",
+    "hoek": "4.2.0",
+    "handlebars": "4.0.12",
+    "marked": "0.6.1",
+    "ws": "5.2.0"
+  }
+}

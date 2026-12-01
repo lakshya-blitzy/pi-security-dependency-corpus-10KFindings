@@ -1,0 +1,7 @@
+# Intentionally outdated QA-only pins. Do not bundle/install.
+source "https://rubygems.org"
+gem "rails", "5.2.0"
+gem "rack", "2.0.3"
+gem "nokogiri", "1.8.1"
+gem "actionpack", "5.2.0"
+gem "devise", "4.4.3"
